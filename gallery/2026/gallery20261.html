@@ -120,11 +120,20 @@
         
         <h2 class="section-title">2026 Photo &amp; Video Gallery</h2>
 
+        <!-- Gallery Category Buttons -->
+        <div class="gallery-buttons-container">
+            <button type="button" onclick="openSlideshow('hnatlang')" class="btn-year primary-btn" style="padding: 12px 24px; font-size: 1.1rem; cursor: pointer;">📷 Branch Hnatlang</button>
+            <button type="button" onclick="openSlideshow('schedule')" class="btn-year primary-btn" style="padding: 12px 24px; font-size: 1.1rem; cursor: pointer;">📷 Branch Schedule</button>
+            <button type="button" onclick="openSlideshow('group')" class="btn-year primary-btn" style="padding: 12px 24px; font-size: 1.1rem; cursor: pointer;">📷 Group Activities</button>
+        </div>
+
         <!-- Photo & Video Upload Controls -->
         <div class="upload-bar">
             <label for="uploadCategory" class="sr-only" style="position:absolute;left:-9999px;">Category</label>
             <select id="uploadCategory">
-                <option value="hnatlang">2026 Gallery</option>
+                <option value="hnatlang">Branch Hnatlang</option>
+                <option value="schedule">Branch Schedule</option>
+                <option value="group">Group Activities</option>
             </select>
 
             <label for="mediaUploadInput" class="btn-year primary-btn" style="padding: 12px 24px; font-size: 1.05rem; cursor: pointer; margin: 0;">
