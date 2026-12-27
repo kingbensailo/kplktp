@@ -39,6 +39,11 @@
       margin-bottom: 2rem;
       border-bottom: 1px solid var(--border);
       padding-bottom: 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
     }
 
     header h1 {
@@ -51,6 +56,44 @@
       color: var(--muted);
       margin-top: 0.35rem;
       font-size: 0.95rem;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.55rem 0.95rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: rgba(56, 189, 248, 0.14);
+      border-color: rgba(56, 189, 248, 0.45);
+      color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background: rgba(56, 189, 248, 0.24);
+      border-color: var(--accent);
     }
 
     .gallery {
@@ -123,11 +166,16 @@
   </style>
 </head>
 <body>
-  
   <div class="container">
     <header>
-      <h1>Videos Gallery</h1>
-      <p>Manually curated video collection</p>
+      <div>
+        <h1>Videos Gallery</h1>
+        <p>Manually curated video collection</p>
+      </div>
+      <nav class="nav-actions" aria-label="Page navigation">
+        <a class="btn" href="gallery2026.html">&larr; Back</a>
+        <a class="btn btn-primary" href="../../index.html">Home</a>
+      </nav>
     </header>
 
     <main class="gallery">
