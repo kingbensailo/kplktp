@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khuangpuilam KTP Video Gallery 2026</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --surface: #181b22;
+      --surface-hover: #1f242e;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --border: #2a2f3a;
+      --accent: #38bdf8;
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 2rem 1rem 4rem;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.25rem;
+    }
+
+    header h1 {
+      font-size: clamp(1.5rem, 3vw, 2.25rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      color: var(--muted);
+      margin-top: 0.35rem;
+      font-size: 0.95rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .video-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .video-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      background: var(--surface-hover);
+    }
+
+    .video-frame {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #000;
+    }
+
+    .video-frame video {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .video-meta {
+      padding: 1rem 1.1rem 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .video-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+
+    .video-desc {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .video-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.25rem;
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Videos Gallery</h1>
+      <p>Manually curated video collection</p>
+    </header>
+
+    <main class="gallery">
+      <!-- Manual Video Entry 1 -->
+      <article class="video-card">
+        <div class="video-frame">
+          <video controls preload="metadata" poster="videos/clip-01.jpg">
+            <source src="videos/clip-01.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="video-meta">
+          <h2 class="video-title">Morning Ridge Walk</h2>
+          <p class="video-desc">Short handheld clip recorded at sunrise.</p>
+          <div class="video-tags">
+            <span class="tag">Outdoors</span>
+            <span class="tag">1080p</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Manual Video Entry 2 -->
+      <article class="video-card">
+        <div class="video-frame">
+          <video controls preload="metadata" poster="videos/clip-02.jpg">
+            <source src="videos/clip-02.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="video-meta">
+          <h2 class="video-title">Studio Desk Setup</h2>
+          <p class="video-desc">B-roll walkthrough of lighting and audio gear.</p>
+          <div class="video-tags">
+            <span class="tag">Gear</span>
+            <span class="tag">4K</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Duplicate an <article class="video-card"> block below to add more videos -->
+    </main>
+  </div>
+</body>
+</html>

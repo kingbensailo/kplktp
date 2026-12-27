@@ -98,8 +98,10 @@
         <!-- Gallery Category Buttons -->
         <div class="gallery-buttons-container">
             <button onclick="openSlideshow('hnatlang')" class="btn-year primary-btn" style="padding: 12px 24px; font-size: 1.1rem; cursor: pointer;">📷 2026 Hnatlang Photo Gallery</button>
-             <button onclick="openSlideshow('carolservice')" class="btn-year primary-btn" style="padding: 12px 24px; font-size: 1.1rem; cursor: pointer;">📷 2026 Christmas Carol Photo & Video Gallery</button>
+            <button onclick="openSlideshow('carolservice')" class="btn-year primary-btn" style="padding: 12px 24px; font-size: 1.1rem; cursor: pointer;">📷 2026 Christmas Carol Photo Gallery</button>
         </div>
+        <div style="aspect-ratio: 16 / 9; max-width: 800px;">
+</div>
         </div>
     </div>
 
@@ -113,7 +115,6 @@
         </div>
         <button class="next-btn" onclick="changeSlide(1)">&#10095;</button>
     </div>
-
     <script>
         // Data structure for each slideshow category
         const galleryData = {
@@ -178,14 +179,8 @@
                 { src: 'Carol Services/19.jpeg', caption: 'Christmas Carol Service 2026' },
                 { src: 'Carol Services/20.jpeg', caption: 'Christmas Carol Service 2026' },
                 { src: 'Carol Services/21.jpeg', caption: 'Christmas Carol Service 2026' },
-                { src: 'Carol Services/22.jpeg', caption: 'Christmas Carol Service 2026' },
-                { src: 'Carol Services/23.jpeg', caption: 'Christmas Carol Service 2026' },
-                { src: 'Carol Services/24.jpeg', caption: 'Christmas Carol Service 2026' },
+                { src: 'Carol Services/22.jpeg', caption: 'Christmas Carol Service 2026' }
             ],
-            group: [
-                { src: 'images/2026/group1.jpg', caption: 'Group Activities - Fellowship Evening' },
-                { src: 'images/2026/group2.jpg', caption: 'Group Activities - Sports Meet' }
-            ]
         };
 
         let currentCategory = [];
@@ -216,6 +211,7 @@
 
         function updateSlideshow() {
             const imageObj = currentCategory[currentIndex];
+            const videoExtensions = ['mp4', 'webm', 'ogg'];
             document.getElementById('modalImage').src = imageObj.src;
             document.getElementById('modalCaption').innerText = imageObj.caption;
         }
